@@ -6,6 +6,18 @@
   * fromPeerId
 * `String content`
 * `String objectId`
-* `RoomType roomType`  
-* `Status status`
-* `Type type`
+* `enum RoomType roomType` 
+  *Single(0)
+  *Group(1)
+* `enum Status status`
+  * SendStart(0)
+  * SendSucceed(1)
+  * SendReceived(2)
+  * SendFailed(3)
+  * HaveRead(4)
+* `enum Type type`
+  *Text(0)
+  *Response(1)
+  *Image(2)
+  *Audio(3)
+  *Location(4);

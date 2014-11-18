@@ -30,16 +30,16 @@ public interface MsgListener {
 在AVMessageReceiver的onMessage中，
 
 ```java
-          boolean done=false;
-          for(MsgListener listener:listeners){
-            if(listener.onMessageUpdate(otherId)){
-              done=true;
-              break;
-            }
-          }
-          if(!done){
-              notifyMsg(context, msg, group);
-          }
+    boolean done=false;
+    for(MsgListener listener:listeners){
+      if(listener.onMessageUpdate(otherId)){
+         done=true;
+         break;
+      }
+    }
+    if(!done){
+       notifyMsg(context, msg, group);
+    }
 ```
 
 在ChatActivity中，

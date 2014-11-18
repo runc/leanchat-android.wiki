@@ -28,7 +28,7 @@ create table if not exists messages (id integer primary key, objectId varchar(63
 Cursor c = db.query(MESSAGES, null,"convid=?",new String[]{convid}, null, null,TIMESTAMP + " desc",size + "");
 ```
 
-按`convid`来查找即可，convid的构建请见 ```https://leancloud.cn/docs/rest_api.html#构建对话-id```
+按`convid`来查找即可，[convid的构建](https://leancloud.cn/docs/rest_api.html#构建对话-id)
 
 ## 最近会话查询
 

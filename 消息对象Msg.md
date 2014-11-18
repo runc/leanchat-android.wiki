@@ -5,19 +5,23 @@
   * toPeerIds
   * fromPeerId
 * `String content`
+  *Type为文本时，content即为文本内容
+  *Type为图片、语音时，content为url
+  *Type为地理位置时，content为address&latitude&longitude
 
 * `String objectId`
+  * uuid
 
 * `enum RoomType roomType` 
-  * Single
-  * Group
+  * Single，单聊
+  * Group，群聊
 
 * `enum Status status`
-  * SendStart
-  * SendSucceed
-  * SendReceived
-  * SendFailed
-  * HaveRead
+  * SendStart，点击发送按钮后
+  * SendSucceed，到达服务器
+  * SendReceived，到达对方
+  * SendFailed，失败
+  * HaveRead，已阅读，还未实现
 
 * `enum Type type`
   * Text

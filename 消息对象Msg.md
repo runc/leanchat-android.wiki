@@ -12,6 +12,10 @@
 * `String objectId`
   * uuid
 
+* [`String convid`](https://leancloud.cn/docs/rest_api.html#构建对话-id)
+  *单聊时，将peerId排序后，`peerId1:peerId2`的md5值
+  *群聊时，为groupId
+
 * `enum RoomType roomType` 
   * Single，单聊
   * Group，群聊

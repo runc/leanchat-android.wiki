@@ -9,8 +9,8 @@
 * `String objectId`
 
 * `enum RoomType roomType` 
-  *Single(0)
-  *Group(1)
+  * Single
+  * Group
 
 * `enum Status status`
   * SendStart

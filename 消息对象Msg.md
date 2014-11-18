@@ -5,9 +5,9 @@
   * toPeerIds
   * fromPeerId
 * `String content`
-  *Type为文本时，content即为文本内容
-  *Type为图片、语音时，content为url
-  *Type为地理位置时，content为address&latitude&longitude
+  * Type 为文本时，content即为文本内容
+  * Type 为图片、语音时，content为`url`
+  * Type 为地理位置时，content为`address&latitude&longitude`
 
 * `String objectId`
   * uuid

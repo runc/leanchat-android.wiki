@@ -5,7 +5,7 @@ AVOSCloud.initialize(this, publicId,
 ```
 卸载掉原来的LeanChat，避免包名一致，用原来的系统的数据。
 
-2. 自行注册一个用户
+2. 在手机上，自行注册一个用户
 
 3. 在登录状态下，执行App.initTables() 来创建一些后台的表。即找到MainActivity.java，不注释 App.initTables()，运行一次，再注释回去。
 

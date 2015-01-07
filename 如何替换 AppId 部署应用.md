@@ -15,4 +15,6 @@ AVOSCloud.initialize(this, publicId,
 
 ![qq20150107-4](https://cloud.githubusercontent.com/assets/5022872/5632872/3dd4e286-960d-11e4-9275-419bc46e0bc4.png)
 
+还可以查看该项目的表结构，请以公共账号登录 [leancloud.cn](https://leancloud.cn)  账号/密码：leancloud@163.com/Public123 ，应用LeanChat-Public即可，只是一个示例，和本demo的表结构一样，而数据不一样。
+
 接下来就可以正常加好友和聊天了，其它可以细读源代码。
